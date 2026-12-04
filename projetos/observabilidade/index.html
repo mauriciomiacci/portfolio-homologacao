@@ -1,0 +1,10 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Métricas de disponibilidade, latência e capacidade."><title>Observabilidade e alertas | Tecnologia com propósito</title><link rel="stylesheet" href="../../assets/css/style.css?v=0.4.0"><meta name="robots" content="noindex, nofollow, noarchive"></head><body><div style="background:#172B40;color:#F4F1E9;text-align:center;padding:8px 12px;font:600 13px system-ui,sans-serif;letter-spacing:.04em">HML — AMBIENTE DE HOMOLOGAÇÃO · CHG-001 · v0.7.0</div><header><nav class="wrap" aria-label="Navegação"><a href="../../#projetos">← Voltar aos projetos</a></nav></header><main class="wrap project-detail"><section><span class="tag">Projeto conceitual</span><h1>Observabilidade e alertas</h1><p class="project-lead">Métricas de disponibilidade, latência e capacidade.</p><figure class="architecture"><div class="flow"><div>Aplicação / host</div><span class="flow-arrow" aria-hidden="true">→</span><div>Exporters</div><span class="flow-arrow" aria-hidden="true">→</span><div>Prometheus</div><span class="flow-arrow" aria-hidden="true">→</span><div>Alertmanager / Grafana</div></div><figcaption>Fluxo conceitual do cenário proposto.</figcaption></figure><h2>Estratégia</h2><p>Combinar métricas, logs e health checks. Definir SLIs de disponibilidade e latência, com SLOs acordados com o negócio.</p><h2>Exemplo de alerta</h2><pre><code>groups:
+  - name: availability
+    rules:
+      - alert: TargetDown
+        expr: up == 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Target indisponível'</code></pre><h2>Validação proposta</h2><p>Testar a perda de um alvo em laboratório, conferir o alerta, seu encaminhamento e recuperação. A regra depende dos alvos configurados e não detecta, sozinha, todos os tipos de falha.</p><p class="project-note">Material demonstrativo para revisão e validação técnica. Não contém dados internos de clientes.</p></section></main><footer><div class="wrap">Tecnologia com propósito · v0.4.0</div></footer></body></html>
