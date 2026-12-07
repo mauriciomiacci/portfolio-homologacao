@@ -1,0 +1,2 @@
+# Rollback HML
+Desabilitar workflow e cancelar execuções; restaurar Pages para Deploy from a branch, main / (root). Os arquivos estáticos originais permanecem no repositório HML. Se necessário, reverter commits de automação sem force push. Referência HML aa9ed9757cd0e6bf82a8d0bafb32b36943abe41a. Confirmar produção e51d4a89c08e6b3dd764b8cbec4e56f033a40316. Validar página e currículo. Nenhum rollback de PRD necessário.
