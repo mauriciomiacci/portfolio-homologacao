@@ -1,9 +1,7 @@
 # Ambiente de homologação — HML
 
-Espelho de validação do portfólio profissional, CHG-001, v0.7.0.
+Espelho de validação CHG-006, v0.7.1.
 
-Origem: branch homologacao de mauriciomiacci/portfolio-profissional, commit 22307528690214bfd1f73e760e48079b6cf3ef5c.
+Origem: branch homologacao de mauriciomiacci/portfolio-profissional, commit 7ede16eb785a5a3951e682d5e0e2a3fb45f88074.
 
-O site é público para fins de teste; as páginas solicitam não indexação. A produção permanece no repositório original. Esta cópia inclui um aviso de homologação e não deve ser promovida de volta para produção.
-
-A sincronização deste espelho é manual nesta versão.
+Site público com solicitação de não indexação. Não promover este espelho de volta para produção. Sincronização manual; CHG-002 ainda planejada.
